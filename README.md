@@ -8,11 +8,11 @@ Egholm DL, Knudsen MF, Clark CD, Lesemann, JE (2011) Modeling the flow of glacie
 
 ## SPM structure
 SPM is the landscape evolution model and contains modules representing a range of Earth surface processes:
-- glacial processes (isosia), including erosion, sediment transport, avalanching, hydrology
+- glacial processes (isosia), including erosion, sediment transport, avalanching and subglacial hydrology
 - fluvial processes, including erosion and sediment transport
-- hillslope process, including weathering and landslides
+- hillslope processes, including weathering and landslides
 - periglacial processes, including frost cracking
-- Lagrangian particles to track sediment and cosmogenic nuclides
+- Lagrangian particles to track sediment and cosmogenic nuclide concentrations
 
 
 <p align="center">
