@@ -12,7 +12,6 @@ SPM is the landscape evolution model and contains modules representing a range o
 - fluvial processes, including erosion and sediment transport
 - hillslope process, including weathering and landslides
 - periglacial processes, including frost cracking
-- isostasy 
 - Lagrangian particles to track sediment and cosmogenic nuclides
 
 
