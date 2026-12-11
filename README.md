@@ -1,7 +1,7 @@
 # isosia.py
 The isosia glacial landscape evolution model in Python.
 
-The original surface processes model (spm) containing the integrated second-order shallow ice approximation (iSOSIA) was written in C with Matlab codes to create inputs and visualise outputs. This version migrates the Matlab codes into Python to make the model open source. The spm source code remains in C and has been reviewed and debugged using Claude (version Opus 5.5) to improve model performance and fix minor errors and inconsistencies in the code from the latest Matlab version (spm-3.4.8). 
+The original surface processes model (spm) containing the integrated second-order shallow ice approximation (isosia) was written in C with Matlab codes to create inputs and visualise outputs. This version migrates the Matlab codes into Python to make the model open source. The spm source code remains in C and has been reviewed and debugged using Claude (version Opus 5.5) to improve model performance and fix minor errors and inconsistencies in the code from the latest Matlab version (spm-3.4.8). 
 
 Original model reference publication:
 Egholm DL, Knudsen MF, Clark CD, Lesemann, JE (2011) Modeling the flow of glaciers in steep terrains: The integrated second-order shallow ice approximation (iSOSIA). JGR: Earth Surface [http://dx.doi.org/10.1029/2010JF001900](http://dx.doi.org/10.1029/2010JF001900)
