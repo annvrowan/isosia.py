@@ -6,9 +6,9 @@ The original surface processes model (spm) containing the integrated second-orde
 Original model reference publication:
 Egholm DL, Knudsen MF, Clark CD, Lesemann, JE (2011) Modeling the flow of glaciers in steep terrains: The integrated second-order shallow ice approximation (iSOSIA). JGR: Earth Surface [http://dx.doi.org/10.1029/2010JF001900](http://dx.doi.org/10.1029/2010JF001900)
 
-## SPM structure
-SPM is the landscape evolution model and contains modules representing a range of Earth surface processes:
-- glacial processes (isosia), including erosion, sediment transport, avalanching and subglacial hydrology
+## spm structure
+spm is the landscape evolution model and contains modules representing a range of Earth surface processes:
+- glacial processes, including ice flow (isosia), erosion, sediment transport, avalanching and subglacial hydrology
 - fluvial processes, including erosion and sediment transport
 - hillslope processes, including weathering and landslides
 - periglacial processes, including frost cracking
