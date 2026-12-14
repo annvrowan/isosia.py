@@ -1,5 +1,5 @@
 ## List of publications using isosia (Matlab versions; spm-3.4.8 and earlier) 
-These code releases are listed at: https://github.com/annvrowan/isosia.git
+These code releases are listed at: https://github.com/annvrowan/isosia.git and https://github.com/davidlundbek/iSOSIA/releases
 
 ### 2026
 - Rodari, L., Margirier, A., Rowan, A. V., Schmidt, C., Veness, R., Curry, C. S., Scoffield, A. C., Diemont, C. R., Perchanok, F., Jouvet, G., Pedersen, V., Fabel, D., and King, G. E.: Combined luminescence dating and ice-flow modelling to track Holocene sediment transport and storage in the Mer de Glace catchment, French Alps, EGUsphere, [https://doi.org/10.5194/egusphere-2026-1536](https://doi.org/10.5194/egusphere-2026-1536)
