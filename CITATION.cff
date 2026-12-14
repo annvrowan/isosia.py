@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use spm, please cite the software version you used and the iSOSIA paper below."
+title: "spm: surface processes model with iSOSIA"
+version: "4.0.0"
+license: MIT
+repository-code: "https://github.com/annvrowan/spm"
+authors:
+  - family-names: Rowan
+    given-names: Ann V.
+  - family-names: Egholm
+    given-names: David L.
+preferred-citation:
+  type: article
+  title: "Modeling the flow of glaciers in steep terrains: The integrated second-order shallow ice approximation (iSOSIA)"
+  authors:
+    - family-names: Egholm
+      given-names: David L.
+    - family-names: Knudsen
+      given-names: Mads F.
+    - family-names: Clark
+      given-names: Chris D.
+    - family-names: Lesemann
+      given-names: Jerome E.
+  journal: "Journal of Geophysical Research: Earth Surface"
+  volume: 116
+  issue: F2
+  start: F02012
+  year: 2011
+  doi: "10.1029/2010JF001900"

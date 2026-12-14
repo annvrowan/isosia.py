@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spmpy"
+version = "4.0.0"
+description = "Python tools for spm (surface processes model with iSOSIA): write inputs, read and plot outputs"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+dependencies = ["numpy", "scipy", "matplotlib", "pillow"]
+
+[tool.setuptools]
+packages = ["spmpy"]
+
+[tool.setuptools.package-data]
+spmpy = ["*.mat"]

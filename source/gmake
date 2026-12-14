@@ -1,0 +1,5 @@
+#!/bin/sh
+# Builds spm with the Makefile, using gcc-16 unless CC is set (for example CC=gcc-15 ./gmake).
+# The binary is written to ../spm (the spm-3.5.3 folder), as with `make`.
+echo "building spm"
+make CC="${CC:-gcc-16}" "$@"
